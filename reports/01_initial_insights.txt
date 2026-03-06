@@ -1,0 +1,46 @@
+
+SALES FORECASTING - DATA UNDERSTANDING
+
+DATASET OVERVIEW:
+- Total records: 421,570
+- Time period: 2010-02-05 00:00:00 to 2012-10-26 00:00:00
+- Duration: 994 days
+- Stores: 45
+- Departments: 81
+- Store-Department combinations: 3,331
+
+SALES PATTERNS:
+- Total sales (all stores): $6,737,218,987.11
+- Average weekly sales per store-dept: $15,981.26
+- Sales range: $-4,988.94 to $693,099.36
+
+HOLIDAY IMPACT:
+- Holiday weeks: 29661 (7.0%)
+- Average holiday sales: $17,035.82
+- Average non-holiday sales: $15,901.45
+- Holiday boost: 7.1%
+
+SEASONALITY:
+- Peak sales month: Dec
+- Lowest sales month: Jan
+- Clear seasonal pattern observed (higher sales in Nov-Dec)
+
+TOP PERFORMERS:
+- Top store by sales: Store 20 ($301,397,792.46)
+- Top department by sales: Dept 92 ($483,943,341.87)
+
+SELECTED FOR MODELING:
+- Store 1, Department 1
+- 143 weekly observations
+- Average: $22,513.32
+
+DATA QUALITY:
+- Missing values: 0
+- Negative sales (returns/markdowns): 1285 records
+
+NEXT STEPS:
+1. Time series decomposition (trend, seasonality, residuals)
+2. Stationarity testing
+3. Build forecasting models (ARIMA, SARIMA, Prophet)
+4. Evaluate forecast accuracy
+5. Generate future predictions

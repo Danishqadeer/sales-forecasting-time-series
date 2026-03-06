@@ -1,0 +1,37 @@
+
+TIME SERIES ANALYSIS - STORE 1, DEPARTMENT 1
+
+DECOMPOSITION RESULTS:
+- Trend: Upward 
+  ($53.54 change)
+- Seasonality: Detected with period = 52 weeks
+- Seasonal range: $-7,678.59 to $28,524.88
+- Strong year-end peaks observed (November-December)
+
+STATIONARITY TESTING:
+- Original series: Non-stationary (p-value: 0.1102)
+- First difference: Stationary (p-value: 0.0000)
+- Recommended differencing order (d): 1
+
+ACF/PACF INSIGHTS:
+- ACF plot shows gradual decay → Moving Average (MA) component
+- PACF plot shows significant spikes → Autoregressive (AR) component
+- Suggests ARIMA model appropriate
+
+RECOMMENDATIONS FOR MODELING:
+1. Use first differencing (d=1) to achieve stationarity
+2. Consider seasonal ARIMA (SARIMA) with period=52
+3. Test multiple (p, q) combinations
+4. Alternative: Prophet model (handles seasonality automatically)
+
+KEY CHARACTERISTICS:
+- Strong weekly seasonality
+- Yearly seasonality (holiday effects)
+- Trend present but moderate
+- Some outliers (holiday weeks)
+
+NEXT STEPS:
+- Build ARIMA/SARIMA models
+- Implement Prophet model
+- Compare forecast accuracy
+- Generate future predictions
