@@ -1,0 +1,13 @@
+# Ignore large model files
+models/
+*.pkl
+*.h5
+*.joblib
+
+# Ignore data
+data/raw/
+data/processed/
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
